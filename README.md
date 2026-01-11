@@ -1,25 +1,52 @@
-# 💤 LazyVim
-LazyVim with Roslyn and Github Copilot config
+# 💤 LazyVim_Roslyn
 
-For Windows setup
+LazyVim with Roslyn and GitHub Copilot configuration for Windows.
 
-Make sure to install LazyVim
-Refer to the [documentation](https://lazyvim.github.io/installation) to get started.
+Refer to the [official documentation](https://lazyvim.github.io/installation) to get started.
 
-Ensure you have the latest .Net version.
+## Prerequisites
 
-Install 
- - fd
- - ripgrep
- - fuzzyfind
+- Latest .NET SDK ([download here](https://dotnet.microsoft.com/download))
+- [Neovim](https://neovim.io/) >= 0.11.0
 
-  --with scoop
-  scoop install ripgrep fd fzf
-  
-  --with choclotey
-  choco install ripgrep fd fzf
+## Setup
 
-  --nvim requirements--
-  1. Install rosyln LSP through Mason and ai.copilot-chat Lazy Extra if not already installed.
+<details>
+<summary><strong>1. Install Required Tools (Windows)</strong></summary>
 
-  2. Start nvim, navigate to a C# file and ensure the LSP is running. Now run "Copilot setup" to authenticate with Github.
+Install the following command-line tools using your preferred package manager:
+
+- **fd** - Fast file finder
+- **ripgrep** - Fast text search
+- **fzf** - Fuzzy finder
+
+#### With Scoop
+
+```powershell
+scoop install ripgrep fd fzf
+```
+
+#### With Chocolatey
+
+```powershell
+choco install ripgrep fd fzf
+```
+
+</details>
+
+### 2. Install LazyVim
+
+Follow the [LazyVim installation guide](https://lazyvim.github.io/installation).
+
+### 3. Configure Neovim
+
+1. **Install Roslyn LSP**: Open Neovim and install the Roslyn language server through Mason (`:Mason`)
+2. **Install Copilot**: Enable the `ai.copilot-chat` LazyExtra if not already installed
+3. **Authenticate Copilot**:
+   - Navigate to any C# file to ensure LSP is running
+   - Run `:Copilot setup` to authenticate with GitHub
+
+## Features
+
+- 🚀 Roslyn LSP for C# development
+- 🤖 GitHub Copilot integration
