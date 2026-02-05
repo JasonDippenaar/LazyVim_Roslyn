@@ -12,8 +12,8 @@ lazy-lock.json
 
 # Sensitive files - Prevent accidental commits of credentials
 *.env
-*.env.*
 !*.env.example
+*.env.*
 *.pem
 *.key
 *.crt
@@ -31,5 +31,6 @@ credentials.*
 auth.json
 auth.yaml
 auth.yml
-config.json
+**/config/credentials.json
+**/config/secrets.json
 !lua/config/*.lua
