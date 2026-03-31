@@ -4,7 +4,6 @@ return {
   ---@module 'roslyn.config'
   ---@type RoslynNvimConfig
   opts = {
-    -- your configuration comes here; leave empty for default settings
     filewatching = "auto",
     broad_search = false,
     lock_target = false,
@@ -13,7 +12,6 @@ return {
   config = function(_, opts)
     require("roslyn").setup(opts)
 
-    -- Optional: Configure LSP settings using vim.lsp.config
     vim.lsp.config("roslyn", {
       on_attach = function(client, bufnr)
         -- Enable inlay hints if supported
@@ -57,8 +55,27 @@ return {
           dotnet_show_name_completion_suggestions = true,
         },
         ["csharp|background_analysis"] = {
-          background_analysis_dotnet_analyzer_diagnostics_scope = "openFiles",
-          background_analysis_dotnet_compiler_diagnostics_scope = "openFiles",
+          dotnet_analyzer_diagnostics_scope = "fullSolution",
+          dotnet_compiler_diagnostics_scope = "fullSolution",
+        },
+        ["csharp|symbol_search"] = {
+          dotnet_search_reference_assemblies = true,
+        },
+        ["csharp|formatting"] = {
+          dotnet_organize_imports_on_format = true,
+        },
+        ["csharp|quick_info"] = {
+          dotnet_show_remarks_in_quick_info = true,
+        },
+        ["csharp|highlighting"] = {
+          dotnet_highlight_related_regex_components = true,
+          dotnet_highlight_related_json_components = true,
+        },
+        ["csharp|auto_insert"] = {
+          dotnet_enable_auto_insert = true,
+        },
+        ["navigation"] = {
+          dotnet_navigate_to_decompiled_sources = true,
         },
       },
     })
