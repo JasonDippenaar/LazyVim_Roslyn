@@ -1,0 +1,11 @@
+--return {
+--  "folke/noice.nvim",
+--  opts = {
+--    lsp = {
+--      -- Disable noice signature help, use lsp_signature.nvim instead
+--      signature = {
+--        enabled = false,
+--      },
+--    },
+--  },
+--}
