@@ -9,3 +9,28 @@ data
 
 # Plugin managers
 lazy-lock.json
+
+# Sensitive files - Prevent accidental commits of credentials
+*.env
+!*.env.example
+*.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.cer
+*.der
+id_rsa
+id_dsa
+id_ed25519
+secrets.*
+credentials.*
+.secrets
+.credentials
+auth.json
+auth.yaml
+auth.yml
+**/config/credentials.json
+**/config/secrets.json
+!lua/config/*.lua
